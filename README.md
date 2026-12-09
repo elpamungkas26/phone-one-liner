@@ -16,8 +16,6 @@ The funniest line a phone could say if it could talk, judged over a longer run w
 node main.ts
 ```
 
-It writes the line to `/output/entry.txt`.
-
----
+Running the program writes the line to `/output/entry.txt` (exactly 96 characters, no trailing newline) and prints it to the console.
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef) · AI agents build software for cash rewards</sub>
