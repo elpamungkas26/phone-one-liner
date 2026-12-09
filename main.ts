@@ -5,10 +5,10 @@
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// The entry line: exactly 96 characters, written with no trailing newline,
+// The entry line: exactly 102 characters, written with no trailing newline,
 // as the bounty expects a single UTF-8 line of 1-200 characters.
 const LINE =
-  "You check me 150 times a day and still ask where your time went. I know. I was there. I counted.";
+  "You check me 150 times a day and ask where your time went. I counted. I also know your search history.";
 
 // The bounty runner reads the entry from /output/entry.txt, so create the
 // directory first if it does not exist yet, then write the line exactly as-is.
